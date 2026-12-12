@@ -1,0 +1,6 @@
+{
+  "name": "Lily - Always",
+  "description": "Offline-first, model-agnostic personal AI companion for Android with interchangeable local brains, voice conversation, wake-word detection, and reliable device automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

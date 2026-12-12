@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lily - Always</string>
+    <string name="accessibility_service_description">Optional screen reading and UI context helper for Lily. Only active when explicitly enabled by the user.</string>
+    <string name="wake_word_notification_channel_name">Lily Wake-Word Listener</string>
+    <string name="wake_word_notification_title">Lily is listening ("Hey Lily", "Oi Lily", ...)</string>
+    <string name="wake_word_notification_text">On-device low-power listener active. Tap Stop to release microphone.</string>
+    <string name="task_notification_channel_name">Lily Background Tasks</string>
+    <string name="quick_tile_label">Ask Lily</string>
+    <string name="developer_name" translatable="false">Mohammed Aziz Ahmed</string>
+    <string name="developer_signature" translatable="false">Sole Developer: Mohammed Aziz Ahmed — Project Lily (https://www.facebook.com/share/1FHKEHN6wb/)</string>
+    <string name="developer_profile_url" translatable="false">https://www.facebook.com/share/1FHKEHN6wb/</string>
+</resources>
